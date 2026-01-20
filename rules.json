@@ -1,0 +1,52 @@
+[
+    {
+        "category": "Food",
+        "limit": 3000,
+        "message": "Food spending is high. Consider cooking at home."
+    },
+    {
+        "category": "Transport",
+        "limit": 2000,
+        "message": "Transport cost is high. Try public transport."
+    },
+    {
+        "category": "Entertainment",
+        "limit": 1500,
+        "message": "Entertainment spending exceeded the limit."
+    },
+    {
+        "category": "Shopping",
+        "limit": 2500,
+        "message": "Shopping expenses are getting high."
+    },
+    {
+        "category": "Bills",
+        "limit": 4000,
+        "message": "Utility bills are high. Check electricity/water usage."
+    },
+    {
+        "category": "Rent",
+        "limit": 10000,
+        "message": "Rent takes a major part of your income."
+    },
+    {
+        "category": "Education",
+        "limit": 5000,
+        "message": "Education expenses are significant."
+    },
+    {
+        "category": "Health",
+        "limit": 3000,
+        "message": " Health expenses are increasing. Maintain preventive care."
+    },
+    {
+        "category": "Subscriptions",
+        "limit": 1000,
+        "message": "Too many subscriptions. Review and cancel unused ones."
+    },
+    {
+        "category": "Travel",
+        "limit": 6000,
+        "message": "Travel spending is high. Plan trips carefully."
+    }
+]

@@ -48,5 +48,10 @@
         "category": "Travel",
         "limit": 6000,
         "message": "Travel spending is high. Plan trips carefully."
+    },
+    {
+        "category": "Insurrance",
+        "limit": 6000,
+        "message": "Insurrance should be minimized."
     }
 ]

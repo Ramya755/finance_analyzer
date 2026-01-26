@@ -34,5 +34,23 @@
         "category": "education 2000",
         "amount": 20000.0,
         "note": "better"
+    },
+    {
+        "date": "2020-3-12",
+        "category": "bills",
+        "amount": 2000.0,
+        "note": "waste"
+    },
+    {
+        "date": "2026-01-2026",
+        "category": "food",
+        "amount": 1000.0,
+        "note": "tasty"
+    },
+    {
+        "date": "2026-01-26",
+        "category": "shopping",
+        "amount": 2000.0,
+        "note": "good"
     }
 ]
